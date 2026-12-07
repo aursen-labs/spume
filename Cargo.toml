@@ -34,7 +34,7 @@ crux_core = { version = "0.20", optional = true }
 crux_http = { version = "0.20", default-features = false, optional = true }
 facet = { version = "=0.46.5", optional = true }
 futures = { version = "0.3", optional = true }
-gloo-net = { version = "0.7.0", default-features = false, features = [
+gloo-net = { version = "0.8.0", default-features = false, features = [
     "http",
     "json",
 ], optional = true }
@@ -42,11 +42,11 @@ gloo-timers = { version = "0.4", features = ["futures"], optional = true }
 js-sys = { version = "0.3", optional = true }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-solana-address = "~2.7.0"
+solana-address = "~2.9.1"
 solana-epoch-info = { version = "3.1", features = ["serde"] }
-solana-epoch-schedule = { version = "~3.3.0", features = ["serde"] }
-solana-rpc-client-types = "~4.3.0"
-solana-transaction-status-client-types = "4.3.0"
+solana-epoch-schedule = { version = "~3.4.0", features = ["serde"] }
+solana-rpc-client-types = "~4.4.2"
+solana-transaction-status-client-types = "4.4.2"
 wasm-bindgen = { version = "0.2", optional = true }
 wasm-bindgen-futures = { version = "0.4", optional = true }
 web-sys = { version = "0.3", features = [
@@ -61,7 +61,7 @@ getrandom = { version = "0.3.4", features = ["wasm_js"] }
 getrandom-04 = { package = "getrandom", version = "0.4", features = ["wasm_js"] }
 
 [dev-dependencies]
-solana-account-decoder-client-types = "4.3"
+solana-account-decoder-client-types = "4.4"
 wasm-bindgen-test = "0.3"
 
 [package.metadata.docs.rs]

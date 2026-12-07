@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the agave client types (`solana-rpc-client-types`, `solana-transaction-status-client-types`) to 4.4, raising `solana-address` to 2.9 and `solana-epoch-schedule` to 3.4. Agave 4.4 needs rustc 1.98.1 or later.
+- Updated `gloo-net` to 0.8.
+
 ## [0.4.0] - 2026-10-04
 
 ### Added
